@@ -1,30 +1,32 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\SIS457\\tarea3\\DemoBiblioteca\\",
+  "WorkspaceRootPath": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0014E602-F89E-1306-0668-DC8F34786D9B}|DemoPruebaUnitaria\\DemoPruebaUnitaria.csproj|d:\\sis457\\tarea3\\demobiblioteca\\demopruebaunitaria\\testunitcuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0014E602-F89E-1306-0668-DC8F34786D9B}|DemoPruebaUnitaria\\DemoPruebaUnitaria.csproj|solutionrelative:demopruebaunitaria\\testunitcuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|d:\\prueba tarea3 sis 457\\demounittest\\demobiblioteca\\demobiblioteca\\circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|solutionrelative:demobiblioteca\\circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|d:\\sis457\\tarea3\\demobiblioteca\\demobiblioteca\\rectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitCuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\demobiblioteca\\rectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|solutionrelative:demobiblioteca\\rectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0014E602-F89E-1306-0668-DC8F34786D9B}|DemoPruebaUnitaria\\DemoPruebaUnitaria.csproj|d:\\sis457\\tarea3\\demobiblioteca\\demopruebaunitaria\\testunitrectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0014E602-F89E-1306-0668-DC8F34786D9B}|DemoPruebaUnitaria\\DemoPruebaUnitaria.csproj|solutionrelative:demopruebaunitaria\\testunitrectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|D:\\SIS457\\tarea3\\DemoBiblioteca\\demobiblioteca\\cuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\demobiblioteca\\cuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|solutionrelative:demobiblioteca\\cuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|D:\\SIS457\\tarea3\\DemoBiblioteca\\demobiblioteca\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\demobiblioteca\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|solutionrelative:demobiblioteca\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|D:\\SIS457\\tarea3\\DemoBiblioteca\\demobiblioteca\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\demobiblioteca\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB22CB54-03EE-4D7A-A7CC-17CAA81A5B0F}|DemoBiblioteca\\DemoBiblioteca.csproj|solutionrelative:demobiblioteca\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitRectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,54 +36,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "Circulo.cs",
+              "DocumentMoniker": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Circulo.cs",
+              "RelativeDocumentMoniker": "DemoBiblioteca\\Circulo.cs",
+              "ToolTip": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Circulo.cs",
+              "RelativeToolTip": "DemoBiblioteca\\Circulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T02:13:24.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "TestUnitRectangulo.cs",
               "DocumentMoniker": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitRectangulo.cs",
-              "RelativeDocumentMoniker": "DemoPruebaUnitaria\\TestUnitRectangulo.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitRectangulo.cs",
               "ToolTip": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitRectangulo.cs",
-              "RelativeToolTip": "DemoPruebaUnitaria\\TestUnitRectangulo.cs",
+              "RelativeToolTip": "..\\..\\..\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitRectangulo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T00:51:01.851Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-14T00:51:01.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Rectangulo.cs",
+              "DocumentMoniker": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Rectangulo.cs",
+              "RelativeDocumentMoniker": "DemoBiblioteca\\Rectangulo.cs",
+              "ToolTip": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Rectangulo.cs",
+              "RelativeToolTip": "DemoBiblioteca\\Rectangulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:51:25.534Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Rectangulo.cs",
-              "DocumentMoniker": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Rectangulo.cs",
-              "RelativeDocumentMoniker": "DemoBiblioteca\\Rectangulo.cs",
-              "ToolTip": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Rectangulo.cs",
-              "RelativeToolTip": "DemoBiblioteca\\Rectangulo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-12T20:51:25.534Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "TestUnitCuadrado.cs",
               "DocumentMoniker": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitCuadrado.cs",
-              "RelativeDocumentMoniker": "DemoPruebaUnitaria\\TestUnitCuadrado.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitCuadrado.cs",
               "ToolTip": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitCuadrado.cs",
-              "RelativeToolTip": "DemoPruebaUnitaria\\TestUnitCuadrado.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "RelativeToolTip": "..\\..\\..\\SIS457\\tarea3\\DemoBiblioteca\\DemoPruebaUnitaria\\TestUnitCuadrado.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-12T20:56:01.665Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-12T20:56:01.665Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Cuadrado.cs",
-              "DocumentMoniker": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Cuadrado.cs",
+              "DocumentMoniker": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Cuadrado.cs",
               "RelativeDocumentMoniker": "DemoBiblioteca\\Cuadrado.cs",
-              "ToolTip": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Cuadrado.cs",
+              "ToolTip": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Cuadrado.cs",
               "RelativeToolTip": "DemoBiblioteca\\Cuadrado.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -91,9 +102,9 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Figura.cs",
-              "DocumentMoniker": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Figura.cs",
+              "DocumentMoniker": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Figura.cs",
               "RelativeDocumentMoniker": "DemoBiblioteca\\Figura.cs",
-              "ToolTip": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Figura.cs",
+              "ToolTip": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Figura.cs",
               "RelativeToolTip": "DemoBiblioteca\\Figura.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -103,9 +114,9 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Class1.cs",
-              "DocumentMoniker": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Class1.cs",
+              "DocumentMoniker": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Class1.cs",
               "RelativeDocumentMoniker": "DemoBiblioteca\\Class1.cs",
-              "ToolTip": "D:\\SIS457\\tarea3\\DemoBiblioteca\\DemoBiblioteca\\Class1.cs",
+              "ToolTip": "D:\\prueba tarea3 sis 457\\DemoUnitTest\\DemoBiblioteca\\DemoBiblioteca\\Class1.cs",
               "RelativeToolTip": "DemoBiblioteca\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

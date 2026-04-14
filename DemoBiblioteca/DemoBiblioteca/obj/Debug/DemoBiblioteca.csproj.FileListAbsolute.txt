@@ -1,0 +1,6 @@
+D:\SIS457\tarea3\DemoBiblioteca\DemoBiblioteca\bin\Debug\DemoBiblioteca.dll
+D:\SIS457\tarea3\DemoBiblioteca\DemoBiblioteca\bin\Debug\DemoBiblioteca.pdb
+D:\SIS457\tarea3\DemoBiblioteca\DemoBiblioteca\obj\Debug\DemoBiblioteca.csproj.AssemblyReference.cache
+D:\SIS457\tarea3\DemoBiblioteca\DemoBiblioteca\obj\Debug\DemoBiblioteca.csproj.CoreCompileInputs.cache
+D:\SIS457\tarea3\DemoBiblioteca\DemoBiblioteca\obj\Debug\DemoBiblioteca.dll
+D:\SIS457\tarea3\DemoBiblioteca\DemoBiblioteca\obj\Debug\DemoBiblioteca.pdb

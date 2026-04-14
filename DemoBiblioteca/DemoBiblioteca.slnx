@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DemoBiblioteca/DemoBiblioteca.csproj" Id="eb22cb54-03ee-4d7a-a7cc-17caa81a5b0f" />
+  <Project Path="DemoPruebaUnitaria/DemoPruebaUnitaria.csproj" />
+</Solution>
